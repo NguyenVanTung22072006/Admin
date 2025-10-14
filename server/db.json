@@ -1,0 +1,241 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Nguyễn Văn A",
+      "email": "nguyenvana@gmail.com",
+      "password": "123456",
+      "phone": "0987654321",
+      "gender": true,
+      "status": true
+    },
+    {
+      "id": 2,
+      "fullName": "Phạm Thị B",
+      "email": "phamthib@gmail.com",
+      "password": "123456",
+      "phone": "0987654322",
+      "gender": false,
+      "status": false
+    },
+    {
+      "id": 3,
+      "fullName": "Trần Văn C",
+      "email": "tranvanc@gmail.com",
+      "password": "123456",
+      "phone": "0987654323",
+      "gender": true,
+      "status": false
+    },
+    {
+      "id": 4,
+      "fullName": "Lê Thị D",
+      "email": "lethid@gmail.com",
+      "password": "123456",
+      "phone": "0987654324",
+      "gender": false,
+      "status": false
+    },
+    {
+      "id": 5,
+      "fullName": "Hoàng Văn E",
+      "email": "hoangvane@gmail.com",
+      "password": "123456",
+      "phone": "0987654325",
+      "gender": true,
+      "status": true
+    },
+    {
+      "id": 6,
+      "fullName": "Đỗ Thị F",
+      "email": "dothif@gmail.com",
+      "password": "123456",
+      "phone": "0987654326",
+      "gender": false,
+      "status": true
+    },
+    {
+      "id": 7,
+      "fullName": "Ngô Văn G",
+      "email": "ngovang@gmail.com",
+      "password": "123456",
+      "phone": "0987654327",
+      "gender": true,
+      "status": false
+    },
+    {
+      "id": 8,
+      "fullName": "Phan Thị H",
+      "email": "phanthih@gmail.com",
+      "password": "123456",
+      "phone": "0987654328",
+      "gender": false,
+      "status": true
+    },
+    {
+      "id": 9,
+      "fullName": "Vũ Văn I",
+      "email": "vuvani@gmail.com",
+      "password": "123456",
+      "phone": "0987654329",
+      "gender": true,
+      "status": true
+    },
+    {
+      "id": 10,
+      "fullName": "Bùi Thị K",
+      "email": "buithik@gmail.com",
+      "password": "123456",
+      "phone": "0987654330",
+      "gender": false,
+      "status": false
+    },
+    {
+      "id": 11,
+      "fullName": "Đặng Văn L",
+      "email": "dangvanl@gmail.com",
+      "password": "123456",
+      "phone": "0987654331",
+      "gender": true,
+      "status": true
+    },
+    {
+      "id": 12,
+      "fullName": "Mai Thị M",
+      "email": "maithim@gmail.com",
+      "password": "123456",
+      "phone": "0987654332",
+      "gender": false,
+      "status": true
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Tiền tích lũy",
+      "image": "",
+      "status": true
+    },
+    {
+      "id": 2,
+      "name": "Tiền xăng",
+      "image": "",
+      "status": false
+    },
+    {
+      "id": 3,
+      "name": "Tiền nhà",
+      "image": "",
+      "status": true
+    },
+    {
+      "id": 4,
+      "name": "Mua sắm",
+      "image": "",
+      "status": true
+    },
+    {
+      "id": 5,
+      "name": "Ăn uống",
+      "image": "",
+      "status": true
+    }
+  ],
+  "monthlyCategories": [
+    {
+      "id": 1,
+      "month": "2025-09",
+      "categories": [
+        {
+          "id": 1,
+          "categoryId": 1,
+          "name": "Tiền tích lũy",
+          "budget": 300000
+        },
+        {
+          "id": 2,
+          "categoryId": 2,
+          "name": "Tiền xăng",
+          "budget": 500000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "month": "2025-10",
+      "categories": [
+        {
+          "id": 3,
+          "categoryId": 3,
+          "name": "Tiền nhà",
+          "budget": 2000000
+        },
+        {
+          "id": 4,
+          "categoryId": 5,
+          "name": "Ăn uống",
+          "budget": 1500000
+        }
+      ]
+    },
+    {
+      "id": 1759973303858,
+      "month": "2025-11",
+      "categories": []
+    },
+    {
+      "id": 1759989955379,
+      "month": "2025-12",
+      "categories": []
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1760059896558,
+      "createdDate": "2025-10-10T01:31:36.558Z",
+      "total": 222222,
+      "description": "đi chơi",
+      "categoryId": 1,
+      "monthlyCategoryId": 1
+    },
+    {
+      "id": 1760060785735,
+      "createdDate": "2025-10-10T01:46:25.735Z",
+      "total": 333333,
+      "description": "a",
+      "categoryId": 1,
+      "monthlyCategoryId": 1
+    },
+    {
+      "id": 1760060792137,
+      "createdDate": "2025-10-10T01:46:32.137Z",
+      "total": 44444444,
+      "description": "b",
+      "categoryId": 1,
+      "monthlyCategoryId": 1
+    },
+    {
+      "id": 1760060801088,
+      "createdDate": "2025-10-10T01:46:41.088Z",
+      "total": 55555555,
+      "description": "c",
+      "categoryId": 2,
+      "monthlyCategoryId": 1
+    },
+    {
+      "id": 1760060819411,
+      "createdDate": "2025-10-10T01:46:59.411Z",
+      "total": 77777,
+      "description": "e",
+      "categoryId": 1,
+      "monthlyCategoryId": 1
+    }
+  ],
+  "monthlyBudgets": [
+    {
+      "month": "2025-12",
+      "amount": 7000000,
+      "id": 1
+    }
+  ]
+}
